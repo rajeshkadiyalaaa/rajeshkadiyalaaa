@@ -62,6 +62,8 @@ Currently deepening expertise in:
 ## 🔗 Connect With Me
 
 - **GitHub**: [@rajeshkadiyalaaa](https://github.com/rajeshkadiyalaaa)
+- **Email**: [@rajeshkadiyalaaa](rajeshkadiyalaaa@gmail.com)
+- **Check My Portfolio**:[Portfolio](https://portfolio-rajeshkadiyalaaas-projects.vercel.app)
 - **Interests**: AI, Machine Learning, Full-Stack Development, Open Source
 
 ---
