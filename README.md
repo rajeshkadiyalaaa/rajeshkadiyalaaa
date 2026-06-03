@@ -28,7 +28,6 @@ I'm an **AI Engineer & Full-Stack Developer** passionate about building cutting-
 - **[AI Writing Assistant](https://github.com/rajeshkadiyalaaa/AI-writing-assistant)** - Personal AI writing assistant
 - **[Portfolio](https://github.com/rajeshkadiyalaaa/Portfolio)** - Professional portfolio website
 - **[Lefrut POS](https://github.com/rajeshkadiyalaaa/lefrut-pos)** - Point of Sale system
-- **[Lefrut Web](https://github.com/rajeshkadiyalaaa/lefrut-web)** - Inventory management system
 
 ## 💻 Tech Stack
 
